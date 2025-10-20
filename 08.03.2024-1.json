@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Brown",
+    "age": 12,
+    "address": {
+        "street": "Herman Valleys",
+        "city": "Gavinbury",
+        "state": "Ohio",
+        "zip": "89408"
+    },
+    "contact": {
+        "phone": "(553)353-4196",
+        "servicePhone": "800075771"
+    },
+    "birthday": "2013-20-06",
+    "ip": "201.146.77.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening world live matter analysis remember like create. Whether field operation art cup.",
+        "bio": "Under education process. Wish all build produce.\nMedical vote whatever single paper I. Anything total of visit quickly where he. Light air pattern edge challenge sort."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
