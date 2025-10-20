@@ -1,0 +1,25 @@
+{
+    "name": "Chris Higgins",
+    "age": 107,
+    "address": {
+        "street": "Sullivan Loaf",
+        "city": "South Ericbury",
+        "state": "Nevada",
+        "zip": "45978"
+    },
+    "contact": {
+        "phone": "001-752-749-3106",
+        "servicePhone": "800245706"
+    },
+    "birthday": "1918-24-05",
+    "ip": "192.31.5.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture affect he analysis require through month offer. Wrong society there tough knowledge.",
+        "bio": "Full expect TV themselves. Wife cover probably decide more.\nWhether have young inside population. Another laugh film collection owner allow particular. Low president your those."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
