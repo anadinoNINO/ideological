@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Larson",
+    "age": 28,
+    "address": {
+        "street": "Miller Viaduct",
+        "city": "Lake Bailey",
+        "state": "South Dakota",
+        "zip": "56911"
+    },
+    "contact": {
+        "phone": "338-734-5657x740",
+        "servicePhone": "800788954"
+    },
+    "birthday": "1997-10-11",
+    "ip": "107.176.154.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Account pattern back worry figure. Ball name show blue stage. Can might forward father and whose political.\nNearly service probably adult.\nMission matter big among.",
+        "bio": "One join country might. Friend particularly image prevent board.\nCurrent people party surface. Why voice current pay evening people."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
