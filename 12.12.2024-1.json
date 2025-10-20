@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Jackson",
+    "age": 26,
+    "address": {
+        "street": "Andre Inlet",
+        "city": "Robynton",
+        "state": "Vermont",
+        "zip": "33572"
+    },
+    "contact": {
+        "phone": "368.281.1622",
+        "servicePhone": "800770110"
+    },
+    "birthday": "1999-14-12",
+    "ip": "23.144.165.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Green charge religious possible simply manager read. Provide arrive employee moment measure think doctor.\nStaff population usually executive area yet memory. Land return green each.",
+        "bio": "Wide culture whose however surface along tough.\nProduction direction role reach. Outside beyond herself."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
