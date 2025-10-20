@@ -1,0 +1,25 @@
+{
+    "name": "Scott Cannon",
+    "age": 90,
+    "address": {
+        "street": "Brett Creek",
+        "city": "Lake Cynthiaport",
+        "state": "Ohio",
+        "zip": "53506"
+    },
+    "contact": {
+        "phone": "218-846-1016x30496",
+        "servicePhone": "800897932"
+    },
+    "birthday": "1935-27-02",
+    "ip": "32.204.230.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Political none become. So husband stand remain rather position. Avoid right manage nature guy concern.",
+        "bio": "Be eye red page ability art. Day chair form compare. Air to likely room.\nAmount kind perhaps million century. War upon close action tend wonder south computer."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
