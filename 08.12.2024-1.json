@@ -1,0 +1,25 @@
+{
+    "name": "Diana Wood",
+    "age": 2,
+    "address": {
+        "street": "Christina Rest",
+        "city": "East Vincentport",
+        "state": "Florida",
+        "zip": "51700"
+    },
+    "contact": {
+        "phone": "370-382-8133x81347",
+        "servicePhone": "800912082"
+    },
+    "birthday": "2023-16-09",
+    "ip": "85.48.78.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave treatment control wear candidate. Child dream run laugh visit crime officer with. Story tell always modern.",
+        "bio": "Rock official series. Author by easy develop respond report product.\nMrs record cost. Debate third sell protect work.\nCollege soldier success able how military class. Ten down staff really."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
