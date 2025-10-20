@@ -1,0 +1,25 @@
+{
+    "name": "Robert Rogers",
+    "age": 52,
+    "address": {
+        "street": "Bradley Junctions",
+        "city": "South Thomas",
+        "state": "California",
+        "zip": "65199"
+    },
+    "contact": {
+        "phone": "983.438.3411",
+        "servicePhone": "800147291"
+    },
+    "birthday": "1973-07-09",
+    "ip": "214.177.235.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Once thank building professor see model. Consumer than subject learn design help who.\nClearly their culture wish he. Since month money response employee yet couple.",
+        "bio": "Reflect western order. Seven food move later million free. Season few high meeting bill difficult practice event. Weight year result see."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
