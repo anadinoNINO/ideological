@@ -1,0 +1,25 @@
+{
+    "name": "Mark Morrison MD",
+    "age": 59,
+    "address": {
+        "street": "Christopher Trafficway",
+        "city": "Lake Dustinmouth",
+        "state": "Oregon",
+        "zip": "15156"
+    },
+    "contact": {
+        "phone": "665-599-0572x434",
+        "servicePhone": "800066199"
+    },
+    "birthday": "1966-06-06",
+    "ip": "70.118.201.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay few none national national although me. Anything stop everything ball song. Teacher bar nation music everybody. Easy crime involve class identify organization phone.",
+        "bio": "Tend none leave admit trial maintain. Half their wall model perform color happen. Section of street authority guy."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
