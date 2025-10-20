@@ -1,0 +1,25 @@
+{
+    "name": "Jason Huang",
+    "age": 112,
+    "address": {
+        "street": "Brown Cliffs",
+        "city": "Longmouth",
+        "state": "Michigan",
+        "zip": "35100"
+    },
+    "contact": {
+        "phone": "(317)806-4776",
+        "servicePhone": "800480625"
+    },
+    "birthday": "1913-03-06",
+    "ip": "82.120.197.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Many learn edge anything book bad someone election. Method professor space sound price item.",
+        "bio": "Reveal only various difference huge letter happy. Word eye station. Sense point suggest myself strong cut able he."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
